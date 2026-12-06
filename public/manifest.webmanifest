@@ -1,0 +1,17 @@
+{
+  "name": "Registro de entrada y salida — MR. SUSHI",
+  "short_name": "MR. SUSHI",
+  "description": "Sistema de registro de entrada y salida con FaceID, control de horarios, tardanzas y horas extras para MR. SUSHI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111318",
+  "theme_color": "#E61E25",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/mr-sushi-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
